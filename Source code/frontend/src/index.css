@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --color-soc-bg: #0b0f19;
+  --color-soc-panel: #111827;
+  --color-soc-cyan: #00e5ff;
+  --color-soc-red: #ff3d57;
+  --color-soc-green: #00e676;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-sans: "Syne", sans-serif;
+}
+
+body {
+  background-color: var(--color-soc-bg);
+  color: white;
+  font-family: var(--font-sans);
+}
+
+code, pre {
+  font-family: var(--font-mono);
+}
+
+/* Background grid pattern */
+.bg-grid-pattern {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(0, 229, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 229, 255, 0.02) 1px, transparent 1px);
+}
+
+/* Glowing Border Classes for Stat Cards */
+.glow-cyan {
+  border-color: rgba(0, 229, 255, 0.3) !important;
+  box-shadow: 0 0 15px -3px rgba(0, 229, 255, 0.15), inset 0 0 10px rgba(0, 229, 255, 0.02);
+}
+.glow-cyan:hover {
+  border-color: rgba(0, 229, 255, 0.6) !important;
+  box-shadow: 0 0 20px -3px rgba(0, 229, 255, 0.3), inset 0 0 10px rgba(0, 229, 255, 0.05);
+}
+
+.glow-green {
+  border-color: rgba(0, 230, 118, 0.3) !important;
+  box-shadow: 0 0 15px -3px rgba(0, 230, 118, 0.15), inset 0 0 10px rgba(0, 230, 118, 0.02);
+}
+.glow-green:hover {
+  border-color: rgba(0, 230, 118, 0.6) !important;
+  box-shadow: 0 0 20px -3px rgba(0, 230, 118, 0.3), inset 0 0 10px rgba(0, 230, 118, 0.05);
+}
+
+.glow-red {
+  border-color: rgba(255, 61, 87, 0.3) !important;
+  box-shadow: 0 0 15px -3px rgba(255, 61, 87, 0.15), inset 0 0 10px rgba(255, 61, 87, 0.02);
+}
+.glow-red:hover {
+  border-color: rgba(255, 61, 87, 0.6) !important;
+  box-shadow: 0 0 20px -3px rgba(255, 61, 87, 0.3), inset 0 0 10px rgba(255, 61, 87, 0.05);
+}
+
+.glow-purple {
+  border-color: rgba(168, 85, 247, 0.3) !important;
+  box-shadow: 0 0 15px -3px rgba(168, 85, 247, 0.15), inset 0 0 10px rgba(168, 85, 247, 0.02);
+}
+.glow-purple:hover {
+  border-color: rgba(168, 85, 247, 0.6) !important;
+  box-shadow: 0 0 20px -3px rgba(168, 85, 247, 0.3), inset 0 0 10px rgba(168, 85, 247, 0.05);
+}
+
+/* Sentinel Status Dot Pulse Animation */
+@keyframes status-dot-pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(0, 230, 118, 0.7);
+  }
+  50% {
+    transform: scale(1.2);
+    box-shadow: 0 0 8px 3px rgba(0, 230, 118, 0.4);
+  }
+}
+.animate-status-pulse {
+  animation: status-dot-pulse 2s infinite ease-in-out;
+}
+
+/* Skeleton Loading Shimmer */
+@keyframes skeleton-shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.animate-skeleton {
+  background: linear-gradient(90deg, #111827 25%, #1f2937 50%, #111827 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s infinite linear;
+}
+
+/* Scanline Animation */
+@keyframes scanline-anim {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+.animate-scanline {
+  animation: scanline-anim 8s linear infinite;
+}
+
+/* Page Navigation Fade In */
+@keyframes fade-in-anim {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-in {
+  animation: fade-in-anim 200ms ease-out forwards;
+}
