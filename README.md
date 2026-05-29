@@ -16,12 +16,10 @@ This repository contains the project submission deliverables for the Bachelor of
 
 | Name | Roll Number | Role / Contribution |
 | :--- | :--- | :--- |
-| **Harman Saini** | 2210990XXX | Lead Backend Developer & Wazuh Integrations |
-| **[Teammate 2 Name]** | [Teammate 2 Roll No, e.g. 2210990XXX] | Frontend UX/UI & Dashboard Panels |
-| **[Teammate 3 Name]** | [Teammate 3 Roll No, e.g. 2210990XXX] | Telemetry Logic & Testing Catalog |
-
-> [!NOTE]
-> Please update the table above with your teammate's actual names and roll numbers before finalize.
+| **Harman Saini** | 2210990368 | Team Leader, Lead Backend Developer & Wazuh Integrations |
+| **Gurveer Singh Multani** | 2210990352 | Frontend UX/UI & Dashboard Panels |
+| **Hitesh Kumar Bairagi** | 2210990414 | Telemetry Logic & Testing Catalog |
+| **Gurkeerat Singh Rangi** | 2210990328 | Security Rule Design & Validation Testing |
 
 ---
 
